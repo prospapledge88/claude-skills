@@ -102,7 +102,7 @@ for SKILL_KEY in $(jq -r '.skills | keys[]' "$MANIFEST"); do
       echo "  (dry run — no changes made)"
     else
       mkdir -p "$DEST"
-      rsync -a --delete "$SKILL_SRC/" "$DEST/"
+      rsync -a "$SKILL_SRC/" "$DEST/"
       echo "  SYNCED"
     fi
 
