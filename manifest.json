@@ -1,0 +1,146 @@
+{
+  "version": "1.0.0",
+  "description": "Maps shared Claude Code skills to the repos that use them",
+  "skills": {
+    "infrastructure/archon": {
+      "canonical_source": "prospapledge88/Archon",
+      "targets": [
+        "cjnprospa/njc-intelligence",
+        "dynamous-community/workshops",
+        "prospapledge88/brand-researcher",
+        "prospapledge88/prospa-claud-tool"
+      ],
+      "target_path": ".claude/skills/archon"
+    },
+    "research/content-research-writer": {
+      "canonical_source": "prospapledge88/prospa-claud-tool",
+      "targets": [
+        "prospapledge88/brand-researcher"
+      ],
+      "target_path": ".claude/skills/content-research-writer"
+    },
+    "research/source-quality-assessor": {
+      "canonical_source": "prospapledge88/prospa-claud-tool",
+      "targets": [
+        "prospapledge88/brand-researcher"
+      ],
+      "target_path": ".claude/skills/source-quality-assessor"
+    },
+    "research/evidence-convergence-mapper": {
+      "canonical_source": "prospapledge88/prospa-claud-tool",
+      "targets": [
+        "prospapledge88/brand-researcher"
+      ],
+      "target_path": ".claude/skills/evidence-convergence-mapper"
+    },
+    "research/deep-research-prompt-writer": {
+      "canonical_source": "prospapledge88/prospa-claud-tool",
+      "targets": [
+        "prospapledge88/brand-researcher"
+      ],
+      "target_path": ".claude/skills/deep-research-prompt-writer"
+    },
+    "content/output-format-transformer": {
+      "canonical_source": "prospapledge88/prospa-claud-tool",
+      "targets": [
+        "prospapledge88/brand-researcher"
+      ],
+      "target_path": ".claude/skills/output-format-transformer"
+    },
+    "content/brand-voice": {
+      "canonical_source": "prospapledge88/brand-researcher",
+      "targets": [],
+      "target_path": ".claude/skills/brand-voice"
+    },
+    "content/viral-hooks": {
+      "canonical_source": "prospapledge88/brand-researcher",
+      "targets": [
+        "prospapledge88/prospa-claud-tool"
+      ],
+      "target_path": ".claude/skills/viral-hooks"
+    },
+    "content/content-refiner": {
+      "canonical_source": "prospapledge88/brand-researcher",
+      "targets": [],
+      "target_path": ".claude/skills/content-refiner"
+    },
+    "strategy/solo-founder-strategist": {
+      "canonical_source": "prospapledge88/prospa-claud-tool",
+      "targets": [
+        "prospapledge88/brand-researcher"
+      ],
+      "target_path": ".claude/skills/solo-founder-strategist"
+    },
+    "strategy/high-stakes-responder": {
+      "canonical_source": "prospapledge88/brand-researcher",
+      "targets": [
+        "prospapledge88/prospa-claud-tool"
+      ],
+      "target_path": ".claude/skills/high-stakes-responder"
+    },
+    "strategy/positioning-angles": {
+      "canonical_source": "prospapledge88/brand-researcher",
+      "targets": [],
+      "target_path": ".claude/skills/positioning-angles"
+    },
+    "quality/self-evaluation-rubric": {
+      "canonical_source": "prospapledge88/prospa-claud-tool",
+      "targets": [
+        "prospapledge88/brand-researcher"
+      ],
+      "target_path": ".claude/skills/self-evaluation-rubric"
+    },
+    "quality/skill-writer": {
+      "canonical_source": "prospapledge88/prospa-claud-tool",
+      "targets": [
+        "prospapledge88/brand-researcher"
+      ],
+      "target_path": ".claude/skills/skill-writer"
+    },
+    "quality/copy-style-qa": {
+      "canonical_source": "prospapledge88/prospa-claud-tool",
+      "targets": [
+        "prospapledge88/pledge-AG1"
+      ],
+      "target_path": ".claude/skills/copy-style-qa"
+    },
+    "ux/ux-researcher-designer": {
+      "canonical_source": "prospapledge88/prospa-claud-tool",
+      "targets": [
+        "prospapledge88/brand-researcher"
+      ],
+      "target_path": ".claude/skills/ux-researcher-designer"
+    },
+    "ux/ux-docs-author": {
+      "canonical_source": "prospapledge88/pledge-AG1",
+      "targets": [
+        "prospapledge88/prospa-claud-tool",
+        "prospapledge88/brand-researcher"
+      ],
+      "target_path": ".claude/skills/ux-docs-author"
+    }
+  },
+  "projects": {
+    "cjnprospa/njc-intelligence": {
+      "local_path": "/Users/cjnv3/njc-intelligence"
+    },
+    "dynamous-community/workshops": {
+      "local_path": "/Users/cjnv3/dynamous-workshop/workshops"
+    },
+    "prospapledge88/Archon": {
+      "local_path": "/Users/cjnv3/archon-system/Archon"
+    },
+    "prospapledge88/brand-researcher": {
+      "local_path": "/Users/cjnv3/brand-researcher"
+    },
+    "prospapledge88/pledge-AG1": {
+      "local_path": "/Users/cjnv3/pledgeup"
+    },
+    "prospapledge88/pledgeup-landing": {
+      "local_path": "/Users/cjnv3/pledgeup-landing"
+    },
+    "prospapledge88/prospa-claud-tool": {
+      "local_path": "/Users/cjnv3/prospa-claud-tool"
+    }
+  }
+}
